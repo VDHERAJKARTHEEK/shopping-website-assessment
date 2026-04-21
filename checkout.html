@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Checkout</h2>
+
+<h3>Your Cart</h3>
+<ul id="cartItems"></ul>
+
+<form onsubmit="return validateForm()">
+
+<input type="text" id="name" placeholder="Full Name"><br><br>
+<input type="text" id="email" placeholder="Email"><br><br>
+<input type="text" id="phone" placeholder="Phone"><br><br>
+<input type="text" id="address" placeholder="Address"><br><br>
+<input type="text" id="city" placeholder="City"><br><br>
+<input type="text" id="pin" placeholder="PIN Code"><br><br>
+
+Payment:
+<input type="radio" name="pay"> UPI
+<input type="radio" name="pay"> Card<br><br>
+
+<input type="checkbox" id="terms"> Accept Terms<br><br>
+
+<input type="submit" value="Place Order">
+
+</form>
+
+<script src="js/script.js"></script>
+</body>
+</html>
